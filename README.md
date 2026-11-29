@@ -1,6 +1,6 @@
 # Shreyas Salankimatt
 
-I'm a software engineer on the OT security team at ASTRA in Bengaluru. Day to day that means building software that has to hold up around industrial and operational systems, where a bug costs more than a bad deploy.
+I'm a software engineer on the OT security team at [ASTRA](https://astracyber.com/) in Bengaluru. Day to day that means building software that has to hold up around industrial and operational systems, where a bug costs more than a bad deploy.
 
 Outside work I run [Tech House](https://techhouseblr.com), a developer community in Bengaluru. We build things together, run CTFs and ship small tools. Most of my open source ends up there.
 
